@@ -642,8 +642,7 @@ async function downloadFlowFile(format,btn){
   btn.disabled=true;btn.textContent="Preparando "+format.toUpperCase()+"…";
   try{
     const snapshot=structuredClone(flow());
-    const images=Object.fromEntries(Object.keys(panels).map(p=>[p,$("panel-"+p)]));
-    const blob=format==="pdf"?await flowPDF(snapshot,images):await CabinaDibujo.poster(snapshot,images);
+    const blob=format==="pdf"?await flowPDF(snapshot,panelImages):await CabinaDibujo.poster(snapshot,panelImages);
     const a=document.createElement("a"),url=URL.createObjectURL(blob);
     a.href=url;a.download=(snapshot.name.replace(/[<>:"/\\|?*]/g,"-").trim()||"Flujo A320")+" - PF y PM."+format;
     document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);
@@ -754,14 +753,34 @@ function worldLayout(){
  let y=0;const boxes={};for(const p of ["overhead","central","pedestal"]){const w=p==="central"?1000:460,h=w*panels[p].ratio;boxes[p]={x:(1000-w)/2,y,w,h};y+=h+34;}return {w:1000,h:y-34,boxes};
 }
 const mapPoint=p=>{const b=geo[p.panel];return b?{x:b.x+p.x*b.w,y:b.y+p.y*b.h}:null;};
+const panelImages = Object.fromEntries(Object.entries(panels).map(([panel, {label}]) => {
+  const image = new Image();
+  image.id = "panel-" + panel;
+  image.alt = label + " del Airbus A320";
+  image.draggable = false;
+  image.src = cabinaPictures[panel];
+  return [panel, image];
+}));
+let mountedView = null;
 function draw(){
  const vp=$("viewport"),scene=$("scene"),w=vp.clientWidth,h=vp.clientHeight;if(!w||!h)return;
  const world=worldLayout(),padX=w<500?10:22,padY=h<420?50:56,scale=Math.min((w-2*padX)/world.w,(h-2*padY)/world.h)*zoom;
  const sw=Math.max(w,Math.ceil(world.w*scale+padX*2)),sh=Math.max(h,Math.ceil(world.h*scale+padY*2));
  scene.style.width=sw+"px";scene.style.height=sh+"px";geo={};
- for(const p of Object.keys(panels)){let img=$("panel-"+p);if(!img){img=document.createElement("img");img.id="panel-"+p;img.alt=panels[p].label+" del Airbus A320";img.draggable=false;img.src=cabinaPictures[p];scene.insertBefore(img,$("overlay"));}
- const b=world.boxes[p];img.hidden=!b;if(!b)continue;const rect={x:(sw-world.w*scale)/2+b.x*scale,y:(sh-world.h*scale)/2+b.y*scale,w:b.w*scale,h:b.h*scale};geo[p]=rect;
- Object.assign(img.style,{left:rect.x+"px",top:rect.y+"px",width:rect.w+"px",height:rect.h+"px"});}
+ if (mountedView !== view) {
+   const visibleImages = Object.keys(world.boxes).map(panel => panelImages[panel]);
+   scene.replaceChildren(...visibleImages, $("overlay"));
+   mountedView = view;
+ }
+ for (const [panel, box] of Object.entries(world.boxes)) {
+   const x = (sw - world.w * scale) / 2 + box.x * scale;
+   const y = (sh - world.h * scale) / 2 + box.y * scale;
+   const width = box.w * scale, height = box.h * scale;
+   geo[panel] = {x, y, w: width, h: height};
+   Object.assign(panelImages[panel].style, {
+     left: x + "px", top: y + "px", width: width + "px", height: height + "px"
+   });
+ }
  $("viewTitle").textContent=view==="all"?"CABINA COMPLETA":panels[view].label.toUpperCase();$("zoomText").textContent=Math.round(zoom*100)+"%";$("minus").disabled=zoom<=1;$("plus").disabled=zoom>=16;
  document.querySelectorAll("[data-view]").forEach(b=>{b.classList.toggle("on",view===b.dataset.view);b.setAttribute("aria-pressed",String(view===b.dataset.view));});
  const resultColors={ok:"#8deb9b",error:"#ff817b",neutral:"#8edcff"};
