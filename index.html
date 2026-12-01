@@ -1,29 +1,201 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#12191c"><title>Cabina · Flujos A320</title><link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCIgZmlsbD0ibm9uZSI+PHJlY3Qgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByeD0iMTIiIGZpbGw9IiNjMWY0NzQiLz48cGF0aCBkPSJNOCAzNCAyNCA4bDE2IDI2SDI5bC01LTktNSA5SDhaIiBmaWxsPSIjMTgyMTI0Ii8+PHBhdGggZD0iTTcgMzhoMzQiIHN0cm9rZT0iIzE4MjEyNCIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPgo=" type="image/svg+xml"><style>
-*{box-sizing:border-box} :root{color-scheme:dark;--bg:#101517;--card:#192023;--edge:#30393b;--muted:#a9b3b4;--lime:#c0f377;--pf:#a9ed72;--pm:#ffcd63;--mono:"IBM Plex Mono",Consolas,monospace} body{margin:0;background:var(--bg);color:#f1f4ef;font:16px/1.5 Inter,"Segoe UI",Arial,sans-serif}button,input,select{font:inherit}button,a{touch-action:manipulation}button{cursor:pointer;color:inherit;background:none;border:0}button:disabled{opacity:.37;cursor:default}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,#viewport:focus-visible{outline:2px solid var(--lime);outline-offset:2px}a{color:inherit}svg.ico{width:18px;height:18px;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}i[data-i]{display:inline-flex;align-items:center}h1,h2,h3,p{margin:0} .top{height:74px;display:flex;align-items:center;gap:25px;padding:0 clamp(18px,3.5vw,64px);border-bottom:1px solid var(--edge);background:#161c1e}.brand{display:flex;gap:10px;align-items:center}.brand b{font-size:26px;letter-spacing:-1.4px}.divider{height:25px;width:1px;background:var(--edge)}nav,.headActions,.sectionheading,.canvasTools,.viewTabs,.btn,.flat,.vault,.modalActions{display:flex;align-items:center}nav{gap:5px}nav button,.vault,.btn,.flat{gap:8px;font-size:14px;font-weight:600}nav button,.vault{display:flex;align-items:center;padding:9px 13px;border-radius:7px;color:var(--muted)}nav button.active{background:#2b3830;color:var(--lime)}.vault{margin-left:auto;border:1px solid var(--edge);color:#ebf1e9}main{max-width:1850px;margin:auto;padding:38px clamp(18px,3.5vw,64px) 18px}.heading{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;margin-bottom:26px}.crumb,.eyebrow,.canvasHud,.sceneTag,.seqcap{font:600 12px/1.35 var(--mono);letter-spacing:1.35px}.crumb{color:#b6c4bc;display:flex;gap:11px;align-items:center}.crumb>span:not(.mini-plane){color:#60706c}.mini-plane{color:var(--lime)}h1{font-size:clamp(34px,3.6vw,58px);line-height:1.06;letter-spacing:-.055em;margin:11px 0 10px}.heading p{color:#b4bdbb;font-size:15px}.headActions{gap:10px}.btn{justify-content:center;padding:10px 15px;border:1px solid #3a4546;border-radius:8px;min-height:42px;background:#20282a;white-space:nowrap}.btn:hover,.iconbtn:hover,.vault:hover,.flat:hover,.viewTabs button:hover,.row:hover{background:#303a3c}.btn.primary{background:var(--lime);border-color:var(--lime);color:#172415}.btn.primary:hover{background:#d4ff99}.workspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(306px,26.5%);gap:18px;align-items:stretch}.card{border:1px solid var(--edge);border-radius:14px;background:var(--card);overflow:hidden}.board{display:flex;flex-direction:column;min-width:0}.boardhead{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:69px;padding:13px 17px;border-bottom:1px solid var(--edge)}.sectionheading{gap:8px}.sectionheading>i{color:var(--lime)}.sectionheading h2{font-size:16px;letter-spacing:-.3px}.viewTabs{padding:3px;gap:2px;border:1px solid #343e40;background:#111719;border-radius:7px}.viewTabs button{font-size:13px;color:#b6c0be;padding:6px 9px;border-radius:4px}.viewTabs button.on{background:#3b4547;color:#fff;font-weight:650}.canvas{position:relative;min-height:385px;height:clamp(410px,53vh,720px);flex:1;background-color:#10191c;background-image:linear-gradient(#758f8820 1px,transparent 1px),linear-gradient(90deg,#758f8820 1px,transparent 1px),linear-gradient(#536a6522 1px,transparent 1px),linear-gradient(90deg,#536a6522 1px,transparent 1px),radial-gradient(ellipse at 50% 50%,#213036,#121a1e 75%);background-size:112px 112px,112px 112px,28px 28px,28px 28px,auto}.canvasHud,.sceneTag{position:absolute;z-index:2;pointer-events:none;display:flex;align-items:center;gap:9px;color:#c0cfcb}.canvasHud{left:18px;top:15px;font-size:11px;background:#172123dc;padding:5px 8px;border:1px solid #344347;border-radius:4px;letter-spacing:1.2px}.live-dot{width:6px;height:6px;border-radius:50%;background:#9fbea6}.sceneTag{right:16px;bottom:17px;font-size:11px;color:#9bacac}.sceneTag span{width:22px;height:1px;background:#7c8a8d}.canvasTools{position:absolute;z-index:2;bottom:13px;left:50%;transform:translateX(-50%);padding:4px;background:#1c2629f5;border:1px solid #425055;border-radius:8px;gap:1px;box-shadow:0 3px 12px #0004}.canvasTools button{display:grid;place-items:center;width:32px;height:30px;border-radius:4px}.canvasTools button:hover{background:#344145}.canvasTools output{font:13px var(--mono);min-width:39px;text-align:center}.canvasTools>span{height:17px;width:1px;background:#475155;margin:0 3px}#viewport{position:absolute;inset:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#455359 transparent}#scene{position:relative;cursor:crosshair;isolation:isolate;user-select:none}#scene img{display:block;position:absolute;pointer-events:none;user-select:none}#overlay{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}.canvasfoot{display:flex;justify-content:space-between;align-items:center;gap:9px;padding:10px 16px;min-height:52px;border-top:1px solid var(--edge);color:#b4bdbb;font-size:13px}.canvasfoot>span{display:inline-flex;gap:8px;align-items:center}.flat{padding:6px;border-radius:5px;font-size:13px;color:#d2dbd5}.side{padding:19px 20px;display:flex;flex-direction:column;min-width:0}.sidecap,.seqcap,.modalhead,footer,.roleChoice,.listhead,.flowItem{display:flex;align-items:center;justify-content:space-between;gap:9px}.eyebrow,.seqcap{color:#adbcaf;font-size:11px}.iconbtn{display:inline-grid;place-items:center;height:30px;width:32px;border-radius:5px;color:#bfc8c4}.side h2{font-size:clamp(21px,1.65vw,29px);line-height:1.15;letter-spacing:-.035em;overflow-wrap:anywhere;margin:4px 0 9px}.refline{font-size:13px;color:#a8b5b0;margin-bottom:17px;overflow-wrap:anywhere}.refline i{margin-right:6px}.refline svg{width:15px;height:15px}.roleChoice{border:1px solid #384344;border-radius:8px;padding:4px;gap:4px;background:#111719}.roleChoice button{display:flex;align-items:center;justify-content:center;gap:6px;padding:9px 3px;flex:1;color:var(--muted);font-weight:700;font-size:14px;border-radius:5px}.roleChoice button.sel{background:#2e3c2e;color:var(--pf)}.roleChoice button.sel.pm{background:#403823;color:var(--pm)}.dot{width:8px;height:8px;border-radius:50%;background:var(--pf);display:inline-block}.dot.pm{background:var(--pm)}.sub{font-weight:400;font-size:12px}.seqcap{border-top:1px solid var(--edge);padding:16px 0 11px;margin-top:17px;color:#bdc9c2}.count{font-family:var(--mono);color:#c0cbc6;letter-spacing:0;font-size:12px;font-weight:normal}.steps{display:grid;gap:6px;max-height:325px;overflow:auto;scrollbar-width:thin}.row{display:flex;align-items:center;text-align:left;width:100%;gap:11px;padding:9px 10px;border:1px solid #323d3e;border-radius:7px;background:#20292b;min-height:50px}.num{display:inline-grid;place-items:center;flex-shrink:0;min-width:25px;height:25px;border:1px solid #a9ed7266;background:#2d402a;color:var(--pf);border-radius:50%;font:600 13px var(--mono)}.num.pm{color:var(--pm);border-color:#ffcd6366;background:#453c28}.row strong{display:block;font-size:14px;font-weight:600}.row small{display:block;font-size:12px;color:#aeb9b4}.row .end{margin-left:auto;color:#91a298}.row .end svg{width:14px}.rolehelp,.empty,.note{font-size:14px;color:#bcc6c1;line-height:1.5}.empty{border:1px dashed #45504f;border-radius:7px;padding:15px}.sideBottom{margin-top:16px;display:flex;gap:8px}.wide{width:100%}#sideActions{margin-top:auto}.score{font-size:32px;line-height:1.1;font-weight:700;letter-spacing:-1px;color:var(--lime);margin:10px 0}.chip{font:12px var(--mono);color:#d5dfd6}.status-warn{color:#ffcb76}.status-good{color:var(--pf)}.btn.danger,.danger{color:#ffb1a0}.statuscard{padding:12px 0}.tally{font:600 38px var(--mono);color:var(--lime)}footer{font-size:13px;color:#a4b0aa;margin:17px 2px}footer>span,footer a{display:inline-flex;align-items:center;gap:7px}footer a{text-decoration:none}footer svg{width:15px!important}footer a:hover{text-decoration:underline}dialog{max-width:min(490px,94vw);width:490px;max-height:84vh;overflow:auto;background:#1b2426;color:#f2f5ef;border:1px solid #455153;border-radius:14px;padding:23px;box-shadow:0 18px 70px #0009}dialog::backdrop{background:#071013bd}dialog h2{font-size:24px;letter-spacing:-.035em;line-height:1.15}.modalhead{margin-bottom:18px}.modalActions{justify-content:flex-end;flex-wrap:wrap;gap:7px;margin-top:16px}label.field{display:grid;gap:5px;margin:12px 0;color:#d7ded8;font-size:14px;font-weight:600}input,select{background:#12191a;color:#eef4ea;border:1px solid #475251;border-radius:6px;padding:10px 11px;width:100%}.flowItem{padding:10px 0;border-bottom:1px solid var(--edge)}.flowItem button:first-child{text-align:left;flex:1}.flowItem small{display:block;color:var(--muted)}.smallActions{display:flex;flex-wrap:wrap;gap:6px}.smallActions button{padding:6px 9px;border:1px solid var(--edge);border-radius:5px;font-size:13px}.modalActions .flat{min-height:36px}.notice{color:#f0bc79}#toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);border:1px solid #536254;border-radius:8px;background:#243127;color:#eef5e8;padding:10px 15px;z-index:9;font-size:14px;box-shadow:0 4px 16px #0005}button[hidden],[hidden]{display:none!important}
-@media(min-width:1450px){.canvas{min-height:520px}.steps{max-height:420px}}@media(max-width:1120px){.boardhead{flex-wrap:wrap}.workspace{grid-template-columns:minmax(0,1fr) 302px}.side{padding:16px}.sub{display:none}.canvasfoot{flex-wrap:wrap}}@media(max-width:800px){main{padding-top:22px}.heading{flex-wrap:wrap;align-items:center;margin-bottom:18px}.headActions{flex-wrap:wrap}.workspace{grid-template-columns:1fr}.canvas{height:clamp(350px,55vh,570px);flex:auto;min-height:0}.boardhead{min-height:52px}.top{height:60px;gap:10px}.brand b{font-size:21px}.brand img{width:30px;height:30px}.top nav button,.vault{padding:7px 8px}.divider{display:none}.side{padding:18px}.side h2{font-size:25px}.sub{display:inline}.steps{max-height:none}footer{flex-wrap:wrap}.canvasHud{top:9px;left:9px}}@media(max-width:480px){main{padding-left:12px;padding-right:12px}.heading p{font-size:14px}.top{padding:0 10px}.top nav button,.vault{font-size:13px}.top nav svg{display:none}.brand{gap:6px}.boardhead{padding:9px 10px}.viewTabs{width:100%}.viewTabs button{flex:1}.canvasfoot{font-size:12px}.canvas{height:330px}.sceneTag{display:none}.crumb{font-size:10px}.roleChoice button{min-height:42px}}
-
-.flow-tools{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 16px;border-top:1px solid var(--edge);background:#182124;flex-wrap:wrap}
-.curve-control{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:#c9d4cf}
-.curve-control select{width:auto;min-height:35px;padding:5px 8px;font-size:14px}
-.flow-tools .btn{min-height:35px;padding:6px 12px}
-.row.review-ok{border-left:3px solid #8deb9b}.row.review-error{border-left:3px solid #ff817b}
-.row.review-error .num{background:#412b2b;color:#ffaaa4;border-color:#a55a56}
-.row.review-ok .num{background:#253c2e;color:#a1efaf;border-color:#598c65}
-.row.review-error .status-warn,.row.review-error small{color:#ffaaa4}.row.review-ok .status-good{color:#a1efaf}
-
-
-.poster-buttons{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#00205b"><title>Cabina · Flujos A320</title><link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCIgZmlsbD0ibm9uZSI+PHJlY3Qgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByeD0iOCIgZmlsbD0iIzAwMjA1QiIvPjxwYXRoIGQ9Ik04IDM0IDI0IDhsMTYgMjZIMjlsLTUtOS01IDlIOFoiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNOCAzOWgzMiIgc3Ryb2tlPSIjRkY2Mzg0IiBzdHJva2Utd2lkdGg9IjMiLz48L3N2Zz4K" type="image/svg+xml"><style>
+:root {
+  color-scheme: light;
+  --airbus: #00205b;
+  --indigo: #1b0088;
+  --coral: #ed1650;
+  --ink: #132746;
+  --muted: #536478;
+  --edge: #d6dfe8;
+  --wash: #f3f5f8;
+  --pf: #215da2;
+  --pm: #b20f3b;
+  --mono: ui-monospace, Consolas, monospace;
+  --pad: clamp(16px, 3.8vw, 64px);
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--wash); color: var(--ink); font: 1rem/1.5 "Segoe UI", Arial, sans-serif; }
+h1, h2, h3, p { margin: 0; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; background: transparent; border: 0; }
+button, a { touch-action: manipulation; }
+button:disabled { opacity: .48; cursor: default; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, #viewport:focus-visible {
+  outline: 3px solid #2879cb;
+  outline-offset: 2px;
+}
+[hidden] { display: none !important; }
+a { color: var(--airbus); }
+.ico { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; vertical-align: middle; }
+i[data-i] { display: inline-flex; align-items: center; }
+.top {
+  display: flex; align-items: center; gap: 28px; min-height: 66px;
+  padding-inline: max(var(--pad), calc((100% - 1560px) / 2 + var(--pad)));
+  background: var(--airbus); color: white;
+}
+.brand, nav, .vault, nav button, .btn, .flat, .sectionheading, .headActions, .canvasTools,
+.viewTabs, .curve-control, .poster-buttons, .modalActions { display: flex; align-items: center; }
+.brand { gap: 10px; white-space: nowrap; }
+.brand img { width: 34px; height: 34px; }
+.brand b { font-size: 1.35rem; font-weight: 650; letter-spacing: -.045em; }
+.brand b span { font-weight: 350; color: #c3d6f2; }
+.divider { width: 1px; height: 24px; background: #ffffff42; }
+nav { align-self: stretch; gap: 6px; }
+nav button, .vault, .flat, .btn { gap: 8px; font-size: .875rem; font-weight: 600; }
+nav button { align-self: stretch; padding: 0 13px; position: relative; color: #d1ddf3; }
+nav button.active { color: white; }
+nav button.active::after { content: ""; position: absolute; height: 3px; inset: auto 10px 0; background: #ff6384; }
+nav button:hover, .vault:hover { background: #ffffff15; }
+.vault { margin-left: auto; flex-shrink: 0; border: 1px solid #879cc2; padding: 8px 14px; border-radius: 6px; color: white; }
+main { max-width: 1560px; margin: auto; padding: clamp(24px,3vw,44px) var(--pad) 20px; }
+.heading { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 26px; }
+.crumb, .eyebrow, .seqcap, .canvasHud { font-size: .75rem; font-weight: 700; letter-spacing: .095em; }
+.crumb { display: flex; align-items: center; gap: 10px; color: var(--muted); }
+.crumb::before { content: ""; width: 24px; height: 3px; background: var(--coral); }
+.crumb span { color: #8798ab; }
+h1 { font: normal clamp(2.4rem,3.5vw,3.6rem)/1.08 Georgia, "Times New Roman", serif; letter-spacing: -.045em; color: var(--airbus); margin: 9px 0 7px; }
+.heading p { color: var(--muted); }
+.headActions, .poster-buttons, .modalActions { gap: 8px; flex-wrap: wrap; }
+.btn, .flat, .iconbtn, .smallActions button { border-radius: 6px; }
+.btn { justify-content: center; min-height: 42px; padding: 9px 15px; background: white; border: 1px solid #b7c5d4; color: var(--airbus); }
+.btn:hover, .flat:hover, .iconbtn:hover, .smallActions button:hover { background: #ebf0f7; }
+.btn.primary { color: white; background: var(--indigo); border-color: var(--indigo); }
+.btn.primary:hover { background: #153b78; }
+.workspace { display: grid; grid-template-columns: minmax(0,1fr) minmax(314px,28%); gap: 20px; align-items: stretch; }
+.card { background: white; border: 1px solid var(--edge); border-radius: 12px; overflow: hidden; box-shadow: 0 2px 6px #10284508; }
+.board, .side { display: flex; flex-direction: column; min-width: 0; }
+.boardhead, .canvasfoot, .flow-tools, .sidecap, .seqcap, footer, .flowItem, .modalhead {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+}
+.boardhead { padding: 14px 18px; flex-wrap: wrap; }
+.sectionheading { gap: 9px; }
+.sectionheading > i { color: var(--pf); }
+.sectionheading h2 { font-size: 1rem; font-weight: 650; }
+.viewTabs, .roleChoice { gap: 2px; padding: 3px; background: #eef2f6; border: 1px solid var(--edge); border-radius: 7px; }
+.viewTabs button { padding: 6px 10px; min-height: 32px; font-size: .875rem; color: var(--muted); border-radius: 4px; }
+.viewTabs button:hover, .roleChoice button:hover { background: #e1e8f0; }
+.viewTabs button.on { background: white; color: var(--airbus); font-weight: 650; box-shadow: 0 1px 4px #17315535; }
+.canvas {
+  position: relative; flex: 1; min-height: clamp(318px,43vh,600px); background-color: #142940;
+  background-image: linear-gradient(#a7c5e50b 1px,transparent 1px), linear-gradient(90deg,#a7c5e50b 1px,transparent 1px),
+    radial-gradient(ellipse at center,#243c55,#101f35);
+  background-size: 32px 32px,32px 32px,auto;
+}
+.canvasHud { position: absolute; z-index: 2; top: 15px; left: 16px; pointer-events: none; color: #ecf4ff; background: #102138ea; border-left: 2px solid #98caff; padding: 4px 9px; font: 600 .75rem/1.4 var(--mono); letter-spacing: .07em; }
+.canvasTools { position: absolute; z-index: 2; bottom: 11px; right: 13px; padding: 3px; gap: 2px; background: #0c1d33ed; border: 1px solid #586c83; color: white; border-radius: 7px; }
+.canvasTools button { display: grid; place-items: center; width: 34px; height: 32px; border-radius: 4px; }
+.canvasTools button:hover { background: #344b65; }
+.canvasTools output { min-width: 41px; text-align: center; font: .8125rem var(--mono); }
+.canvasTools > span { width: 1px; height: 18px; background: #536780; }
+#viewport { position: absolute; inset: 0; overflow: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: #8095ad transparent; }
+#viewport:focus-visible { outline-offset: -4px; }
+#scene { position: relative; isolation: isolate; cursor: crosshair; user-select: none; }
+#scene img { display: block; position: absolute; pointer-events: none; user-select: none; }
+#overlay { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
+.canvasfoot, .flow-tools { flex-wrap: wrap; padding: 9px 16px; }
+.canvasfoot { color: var(--muted); font-size: .875rem; }
+.canvasfoot > span, footer > span { display: inline-flex; align-items: center; gap: 8px; }
+.flat { color: var(--airbus); padding: 7px; }
+.flat[aria-pressed="true"], .smallActions [aria-pressed="true"] { color: var(--indigo); background: #ebeaf9; }
+.flow-tools { background: #f8fafc; border-top: 1px solid var(--edge); }
+.curve-control { gap: 9px; font-size: .875rem; color: var(--muted); }
+select { appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%23435772' stroke-width='1.5'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 12px center; }
+input, select { width: 100%; min-width: 0; padding: 10px 12px; border: 1px solid #9cacc0; background-color: white; border-radius: 5px; }
+select { padding-right: 33px; }
+.curve-control select { width: auto; min-height: 36px; padding-block: 5px; }
+.poster-buttons .btn { min-height: 36px; padding: 6px 10px; }
+.side { padding: 18px 20px; }
+.eyebrow, .seqcap { color: #425874; }
+.iconbtn { display: inline-grid; place-items: center; min-width: 36px; height: 36px; color: var(--muted); }
+.side h2 { font-size: clamp(1.3rem,1.65vw,1.8rem); font-weight: 620; line-height: 1.18; letter-spacing: -.033em; overflow-wrap: anywhere; }
+.refline { font-size: .875rem; color: var(--muted); margin: 7px 0 17px; overflow-wrap: anywhere; }
+.refline svg { width: 15px; margin-right: 3px; }
+.roleChoice { display: flex; }
+.roleChoice button { flex: 1; min-width: 0; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; column-gap: 6px; padding: 6px 3px; border-radius: 4px; color: var(--muted); font-weight: 700; font-size: .875rem; }
+.roleChoice .sub { flex-basis: 100%; font-size: .75rem; font-weight: 500; }
+.roleChoice button.sel { background: white; box-shadow: 0 1px 4px #17315532; color: var(--pf); }
+.roleChoice button.sel.pm { color: var(--pm); }
+.dot { display: inline-block; width: 8px; height: 8px; background: var(--pf); border-radius: 50%; }
+.dot.pm { background: var(--pm); }
+.seqcap { padding: 16px 0 8px; margin-top: 14px; border-top: 1px solid var(--edge); }
+.count { font: .8125rem/1.4 var(--mono); color: var(--muted); letter-spacing: 0; }
+.steps { display: grid; max-height: 335px; overflow: auto; scrollbar-width: thin; }
+.row { display: flex; align-items: center; text-align: left; gap: 10px; padding: 9px 3px; min-height: 52px; width: 100%; border-bottom: 1px solid #e5eaf0; }
+.row:hover, .flowItem button:first-child:hover { background: #f4f7fb; }
+.num { display: inline-grid; place-items: center; min-width: 27px; height: 27px; flex-shrink: 0; background: #e7eff9; color: var(--pf); border-radius: 50%; font: 650 .8125rem var(--mono); }
+.num.pm { color: var(--pm); background: #fbeaf0; }
+.row strong, .row small, .flowItem small { display: block; overflow-wrap: anywhere; }
+.row strong { font-size: .925rem; font-weight: 600; }
+.row small, .flowItem small { font-size: .8125rem; color: var(--muted); }
+.row .end { margin-left: auto; color: #718196; }
+.row .end svg { width: 15px; }
+.row:focus-visible { outline-offset: -3px; }
+.sideBottom, .smallActions { display: flex; flex-wrap: wrap; gap: 7px; }
+.sideBottom { margin-top: 16px; }
+.wide { width: 100%; }
+#sideActions { margin-top: auto; }
+.note, .empty { font-size: .925rem; line-height: 1.55; color: var(--muted); }
+.empty { border: 1px dashed #b9c6d5; border-radius: 6px; padding: 15px; }
+.score, .tally { font-size: 2.35rem; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--airbus); line-height: 1.1; margin-bottom: 7px; }
+.chip { font-size: .875rem; color: var(--muted); }
+.statuscard { padding-block: 14px; }
+.review-ok .num { background: #dff2eb; color: #155941; }
+.review-error .num { background: #ffebe8; color: #953a2f; }
+.status-good, .row .status-good { color: #176444; }
+.status-warn, .row .status-warn, .notice, .danger { color: #963b2e; }
+footer { font-size: .8125rem; color: var(--muted); margin-top: 16px; flex-wrap: wrap; }
+footer svg { width: 15px !important; }
+footer a { font-weight: 600; text-underline-offset: 3px; }
+dialog { width: min(480px, calc(100vw - 24px)); max-height: 86dvh; overflow: auto; padding: clamp(18px,3vw,28px); border: 1px solid var(--edge); border-radius: 12px; color: var(--ink); box-shadow: 0 20px 80px #081b3945; }
+dialog::backdrop { background: #07162f9c; }
+dialog h2 { font: normal 1.8rem/1.13 Georgia,serif; letter-spacing: -.025em; color: var(--airbus); }
+.modalhead { margin-bottom: 18px; }
+.modalActions { justify-content: flex-end; margin-top: 20px; }
+.field { display: grid; gap: 6px; margin: 14px 0; font-size: .875rem; font-weight: 600; }
+.field input, .field select { font-size: 1rem; font-weight: 400; }
+.flowItem { border-bottom: 1px solid var(--edge); padding-block: 6px; }
+.flowItem button:first-child { flex: 1; min-width: 0; text-align: left; padding: 8px 5px; overflow-wrap: anywhere; }
+.smallActions button { padding: 7px 10px; font-size: .875rem; border: 1px solid #c2ceda; }
+#toast { position: fixed; z-index: 9; bottom: 16px; left: 50%; transform: translateX(-50%); width: max-content; max-width: calc(100% - 28px); padding: 10px 16px; background: var(--airbus); color: white; border-radius: 7px; box-shadow: 0 3px 14px #10284530; }
+@media (max-width: 1000px) {
+  .workspace { gap: 14px; grid-template-columns: minmax(0,1fr) 300px; }
+  .side { padding: 15px; }
+}
+@media (max-width: 800px) {
+  .workspace { grid-template-columns: minmax(0,1fr); }
+  .heading { align-items: flex-start; flex-direction: column; gap: 15px; margin-bottom: 18px; }
+  .boardhead { padding: 12px 14px; }
+  .canvas { flex: auto; min-height: 0; height: clamp(290px,48vh,460px); }
+  .steps { max-height: none; }
+  .side { padding: 16px 18px; }
+}
+@media (max-width: 550px) {
+  .top { flex-wrap: wrap; justify-content: space-between; gap: 0; padding-top: 10px; }
+  .divider { display: none; }
+  nav { order: 1; flex-basis: 100%; margin-top: 6px; }
+  nav button { min-height: 42px; }
+  .vault { margin-left: 8px; }
+  .viewTabs { width: 100%; }
+  .viewTabs button { flex: 1; padding-inline: 3px; }
+  .canvasfoot, .flow-tools { padding: 9px 12px; gap: 5px 10px; }
+  .flow-tools { row-gap: 9px; }
+  .poster-buttons { flex-wrap: wrap; }
+  .poster-buttons .btn { padding-inline: 9px; }
+  .canvasTools button { width: 38px; height: 36px; }
+  .canvasHud { top: 10px; left: 11px; }
+  .board:has([data-view="central"].on) .canvas { height: clamp(235px,65vw,315px); }
+}
 </style></head><body>
-<header class="top"><div class="brand"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCIgZmlsbD0ibm9uZSI+PHJlY3Qgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByeD0iMTIiIGZpbGw9IiNjMWY0NzQiLz48cGF0aCBkPSJNOCAzNCAyNCA4bDE2IDI2SDI5bC01LTktNSA5SDhaIiBmaWxsPSIjMTgyMTI0Ii8+PHBhdGggZD0iTTcgMzhoMzQiIHN0cm9rZT0iIzE4MjEyNCIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPgo=" width="39" height="39" alt=""><b>Cabina</b></div><span class="divider"></span><nav aria-label="Modo"><button data-nav="edit" class="active"><i data-i="route"></i>Editor</button><button data-nav="practice"><i data-i="play"></i>Práctica</button></nav><button class="vault" id="vault"><i data-i="layers"></i>Mis flujos</button></header>
-<main><div class="heading"><div><div class="crumb"><span class="mini-plane"><i data-i="plane"></i></span> AIRBUS A320 <span>/</span> ENTRENAMIENTO</div><h1 id="headline">Flujos de cabina</h1><p id="intro">Marca los mandos en orden y practica la secuencia de cada piloto.</p></div><div class="headActions"><button class="btn" id="newFlow"><i data-i="plus"></i>Nuevo flujo</button><button class="btn primary" id="start"><i data-i="play"></i>Practicar flujo</button></div></div>
+<header class="top"><div class="brand"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCIgZmlsbD0ibm9uZSI+PHJlY3Qgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByeD0iOCIgZmlsbD0iIzAwMjA1QiIvPjxwYXRoIGQ9Ik04IDM0IDI0IDhsMTYgMjZIMjlsLTUtOS01IDlIOFoiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNOCAzOWgzMiIgc3Ryb2tlPSIjRkY2Mzg0IiBzdHJva2Utd2lkdGg9IjMiLz48L3N2Zz4K" width="39" height="39" alt=""><b>Cabina <span>320</span></b></div><span class="divider"></span><nav aria-label="Modo"><button data-nav="edit" class="active"><i data-i="route"></i>Editor</button><button data-nav="practice"><i data-i="play"></i>Práctica</button></nav><button class="vault" id="vault"><i data-i="layers"></i>Mis flujos</button></header>
+<main><div class="heading"><div><div class="crumb">AIRBUS A320 <span>/</span> ENTRENAMIENTO</div><h1 id="headline">Flujos de cabina</h1><p id="intro">Marca los mandos en orden y practica la secuencia de cada piloto.</p></div><div class="headActions"><button class="btn" id="newFlow"><i data-i="plus"></i>Nuevo flujo</button><button class="btn primary" id="start"><i data-i="play"></i>Practicar flujo</button></div></div>
 <div class="workspace"><section class="board card" aria-label="Panel interactivo"><div class="boardhead"><div class="sectionheading"><i data-i="scan"></i><h2>Vista de cabina</h2></div><div class="viewTabs" role="group" aria-label="Vista del panel"><button data-view="all">Completa</button><button data-view="overhead">Overhead</button><button data-view="central" class="on">Central</button><button data-view="pedestal">Pedestal</button></div></div>
-<div class="canvas"><div class="canvasHud"><span class="live-dot"></span><span id="viewTitle">PANEL CENTRAL</span></div>
+<div class="canvas"><div class="canvasHud"><span id="viewTitle">PANEL CENTRAL</span></div>
 <div id="viewport" tabindex="0" aria-label="Cabina interactiva. Usa las flechas para apuntar y Enter para marcar."><div id="scene"><svg id="overlay" aria-hidden="true"></svg></div></div>
-<div class="canvasTools"><button id="minus" title="Alejar" aria-label="Alejar"><i data-i="minus"></i></button><output id="zoomText">100%</output><button id="plus" title="Acercar" aria-label="Acercar"><i data-i="plus"></i></button><span></span><button id="fit" title="Ajustar panel" aria-label="Ajustar panel"><i data-i="fit"></i></button></div><div class="sceneTag"><span></span>A320</div></div>
-<div class="canvasfoot"><span id="footTip"><i data-i="pointer"></i> Haz clic en un mando para añadir un paso.</span><button id="layers" class="flat" aria-pressed="false"><i data-i="layers"></i><span>Ver ambos roles</span></button></div><div id="flowTools" class="flow-tools"><label class="curve-control">Flechas<select id="curve" aria-label="Curvatura de las flechas"><option value="0">Rectas</option><option value="0.16">Curva suave</option><option value="0.3">Curva media</option></select></label><div class="poster-buttons"><button type="button" id="pdfExport" class="btn primary"><i data-i="download"></i>Descargar PDF</button><button type="button" id="pngExport" class="btn" title="Descargar ambos roles con sus indicaciones"><i data-i="download"></i>Descargar PNG</button></div></div></section>
+<div class="canvasTools"><button id="minus" title="Alejar" aria-label="Alejar"><i data-i="minus"></i></button><output id="zoomText">100%</output><button id="plus" title="Acercar" aria-label="Acercar"><i data-i="plus"></i></button><span></span><button id="fit" title="Ajustar panel" aria-label="Ajustar panel"><i data-i="fit"></i></button></div></div>
+<div class="canvasfoot"><span id="footTip"><i data-i="pointer"></i> Haz clic en un mando para añadir un paso.</span><button id="layers" class="flat" aria-pressed="false"><i data-i="layers"></i><span>Ver ambos roles</span></button></div><div id="flowTools" class="flow-tools"><label class="curve-control">Flechas<select id="curve" aria-label="Curvatura de las flechas"><option value="0">Rectas</option><option value="0.16">Curva suave</option><option value="0.3">Curva media</option></select></label><div class="poster-buttons"><button type="button" id="pdfExport" class="btn"><i data-i="download"></i>Descargar PDF</button><button type="button" id="pngExport" class="btn" title="Descargar ambos roles con sus indicaciones"><i data-i="download"></i>Descargar PNG</button></div></div></section>
 <aside class="side card"><div class="sidecap"><span class="eyebrow" id="sidecap">FLUJO ACTIVO</span><button class="iconbtn" id="settings" title="Editar nombre y referencia" aria-label="Editar nombre y referencia"><i data-i="pencil"></i></button></div><h2 id="flowName"></h2><div id="refLine" class="refline"></div><div id="roleArea"></div><div id="sequence"></div><div id="sideActions"></div></aside></div>
 <footer><span><i data-i="drive"></i><span id="saveStatus">Guardado en este navegador</span></span><a href="data:text/markdown;charset=utf-8;base64,IyBDYWJpbmEgwrcgRmx1am9zIGRlbCBBMzIwDQoNCkFicmUgYGluZGV4Lmh0bWxgIGVuIHR1IG5hdmVnYWRvci4gRWwgZWRpdG9yIHkgbGEgcHLDoWN0aWNhIGZ1bmNpb25hbiBzaW4gaW5zdGFsYWNpw7NuIHkgc2luIGNvbmV4acOzbi4gRXN0ZSBIVE1MIGluY2x1eWUgZWwgY8OzZGlnbyB5IGxhcyBpbcOhZ2VuZXMgbmVjZXNhcmlvcy4NCg0KIyMgQ3JlYXIgeSBwcmFjdGljYXINCjEuIFB1bHNhICoqTnVldm8gZmx1am8qKi4gRXNjcmliZSBlbCBub21icmUgeSBsYSBmdWVudGUgcXVlIHVzYXLDoXMgY29tbyByZWZlcmVuY2lhIChtYW51YWwsIHJldmlzacOzbiB5IHDDoWdpbmEpLg0KMi4gRWxpZ2UgKipQRioqIG8gKipQTSoqLCBzZWxlY2Npb25hIGVsIHBhbmVsIHkgaGF6IGNsaWMgZW4gY2FkYSBtYW5kbyBlbiBvcmRlbi4gSW5kaWNhIHN1IG5vbWJyZSwgc3UgYWNjacOzbiB5IGVsIHRhbWHDsW8gZGUgc3Ugw6FyZWEgZGUgYWNpZXJ0by4NCjMuIFB1bHNhIHVuIHBhc28gZGUgbGEgbGlzdGEgcGFyYSBtb2RpZmljYXJsbywgcmV1YmljYXJsbywgY2FtYmlhciBzdSBvcmRlbiBvIGVsaW1pbmFybG8uICoqVmVyIGFtYm9zIHJvbGVzKiogc3VwZXJwb25lIGxhcyBkb3MgcnV0YXMuIEVuICoqQ29tcGxldGEqKiBwdWVkZXMgdmVyIGxhcyBjb25leGlvbmVzIGVudHJlIHBhbmVsZXMuDQo0LiBQdWxzYSAqKlByYWN0aWNhciBmbHVqbyoqLCBlbGlnZSB1biByb2wgeSBtYXJjYSBsb3MgbWFuZG9zIGRlIG1lbW9yaWEuIFVzYSArIHBhcmEgYWNlcmNhciB5IGFycmFzdHJhIGxhIGltYWdlbiBwYXJhIGRlc3BsYXphcnRlLiBDb24gdGVjbGFkbywgZW5mb2NhIGxhIGNhYmluYSwgbXVldmUgbGEgbWlyYSBjb24gbGFzIGZsZWNoYXMgKE1hecO6cyBwYXJhIGF2YW56YXIgbcOhcyByw6FwaWRvKSB5IHVzYSBJbnRybyBwYXJhIG1hcmNhci4NCjUuIFB1bHNhICoqQ29tcGFyYXIgaW50ZW50byoqLiBMb3MgY8OtcmN1bG9zIG51bWVyYWRvcyBtdWVzdHJhbiBsYSByZWZlcmVuY2lhIHkgbG9zIHJvbWJvcyBhenVsZXMgdHVzIGNsaWNzLiBQdWVkZXMgb2N1bHRhciBjYWRhIGNhcGEgbyBzZWxlY2Npb25hciB1bmEgZmlsYSBwYXJhIGFjZXJjYXJ0ZS4gTGEgcHVudHVhY2nDs24gY3VlbnRhIGVsIG1heW9yIG7Dum1lcm8gZGUgbWFuZG9zIHF1ZSByZWNvbm9jaXN0ZSBlbiBlbCBvcmRlbiBjb3JyZWN0by4gRWwgaW5mb3JtZSBpZGVudGlmaWNhIG9taXNpb25lcywgY2xpY3MgZXh0cmEgeSBwYXNvcyBmdWVyYSBkZSBvcmRlbi4gVW5hIG9taXNpw7NuIG5vIGRlc3BsYXphIGVsIHJlc3RvIGRlIGxhcyByZXNwdWVzdGFzLg0KNi4gVHVzIGZsdWpvcyBzZSBndWFyZGFuIGVuIGVsIG5hdmVnYWRvci4gRW4gKipNaXMgZmx1am9zKiogcHVlZGVzIGRlc2NhcmdhciB0b2RvcyBqdW50b3MgbyBndWFyZGFyIGVsIGZsdWpvIGFjdHVhbCBjb21vIEpTT04uIERlc2PDoXJnYWxvcyBhbnRlcyBkZSBlbGltaW5hciBsb3MgZGF0b3MgZGVsIG5hdmVnYWRvciBvIGNhbWJpYXIgZGUgZGlzcG9zaXRpdm8uDQoNCiMjIExsZXZhciB0b2RvcyBsb3MgZmx1am9zIGEgb3RybyBuYXZlZ2Fkb3INCjEuIEVuIGVsIG5hdmVnYWRvciBvcmlnaW5hbCwgYWJyZSAqKk1pcyBmbHVqb3MqKiB5IHB1bHNhICoqRGVzY2FyZ2FyIHRvZG9zKiouIFNlIGRlc2NhcmdhcsOhIHVuIGFyY2hpdm8gYGNhYmluYTMyMC1mbHVqb3MtQUFBQS1NTS1ERC5jYWJpbmEzMjBgLg0KMi4gQWJyZSBDYWJpbmEgZW4gZWwgb3RybyBuYXZlZ2Fkb3IsIGVudHJhIGVuICoqTWlzIGZsdWpvcyoqIHkgcHVsc2EgKipTdWJpciBmbHVqb3MqKi4NCjMuIFNlbGVjY2lvbmEgZWwgYXJjaGl2byBgLmNhYmluYTMyMGAuIFRvZG9zIHN1cyBmbHVqb3MgcXVlZGFyw6FuIGNhcmdhZG9zIHkgZ3VhcmRhZG9zIGVuIGVsIG51ZXZvIG5hdmVnYWRvci4gU2UgYWJyaXLDoSBlbCBmbHVqbyBxdWUgZXN0YWJhIGFjdGl2byBhbCBkZXNjYXJnYXIgbGEgY29waWEuDQoNCkxhIGNvcGlhIGNvbnNlcnZhIGxvcyBub21icmVzLCByZWZlcmVuY2lhcywgc2VjdWVuY2lhcyBQRiB5IFBNLCBwb3NpY2lvbmVzLCDDoXJlYXMgZGUgYWNpZXJ0byB5IGN1cnZhcyBkZSBsYXMgZmxlY2hhcy4gTG9zIGZsdWpvcyBpbXBvcnRhZG9zIHNlIGHDsWFkZW4gYSBsb3MgZXhpc3RlbnRlcyBjb21vIGNvcGlhcyBpbmRlcGVuZGllbnRlczsgbm8gbG9zIHJlZW1wbGF6YW4uIFNpIHN1YmVzIGVsIG1pc21vIGFyY2hpdm8gb3RyYSB2ZXosIHNlIGHDsWFkaXLDoW4gb3RyYXMgY29waWFzLg0KDQoqKlN1YmlyIGZsdWpvcyoqIHRhbWJpw6luIGFjZXB0YSBsb3MgYXJjaGl2b3MgYC5qc29uYCBpbmRpdmlkdWFsZXMgZXhwb3J0YWRvcyBhbnRlcmlvcm1lbnRlLiAqKkZsdWpvIGFjdHVhbCAoLmpzb24pKiogbWFudGllbmUgZXNhIGRlc2NhcmdhIGluZGl2aWR1YWwuIEVsIGZvcm1hdG8gYC5jYWJpbmEzMjBgIGVzIHVuIGFyY2hpdm8gSlNPTiBpZGVudGlmaWNhZG8gY29uIGBmb3JtYXQ6ICJjYWJpbmEtYTMyMC1saWJyYXJ5ImAgeSBgdmVyc2lvbjogMWAsIGNvbiBmZWNoYSBkZSBleHBvcnRhY2nDs24sIGZsdWpvIGFjdGl2byB5IGxpc3RhIGRlIGZsdWpvcy4gTm8gaW5jbHV5ZSBsb3MgaW50ZW50b3MgZGUgcHLDoWN0aWNhLg0KDQpTZSBhY2VwdGFuIGFyY2hpdm9zIGRlIGhhc3RhIDIwIE1CLiBTaSBlbCBhcmNoaXZvIGVzdMOhIGRhw7FhZG8sIHVzYSB1bmEgdmVyc2nDs24gZGVzY29ub2NpZGEgbyBlbCBuYXZlZ2Fkb3Igbm8gcHVlZGUgZ3VhcmRhcmxvLCBzZSBtdWVzdHJhIHVuIGVycm9yIHkgbm8gc2UgYcOxYWRlIG5pbmfDum4gZmx1am8gZGUgZXNhIGltcG9ydGFjacOzbi4NCg0KTGEgZGVtb3N0cmFjacOzbiBlcyB1biBlamVyY2ljaW8gZGUgdWJpY2FjacOzbi4gUGFyYSBwcmFjdGljYXIgcHJvY2VkaW1pZW50b3MgZXNwZWPDrWZpY29zLCBjcmVhIGxhIHJlZmVyZW5jaWEgYSBwYXJ0aXIgZGVsIFNPUCB2aWdlbnRlIGRlIHR1IGNlbnRyby4gRWwgZWplcmNpY2lvIGV2YWzDumEgbGEgdWJpY2FjacOzbiB5IGVsIG9yZGVuIGRlIGxhcyBzZWxlY2Npb25lcy4gRWwgY2FtcG8gZGUgYWNjacOzbiBzaXJ2ZSBkZSByZWZlcmVuY2lhIGVuIGVsIGVkaXRvcjsgZWwgcHJvZ3JhbWEgbm8gc2ltdWxhIHNpc3RlbWFzIG5pIHZhbGlkYSBsYSBwb3NpY2nDs24gZsOtc2ljYSBkZSB1biBpbnRlcnJ1cHRvci4NCg0KIyMgR2l0SHViIFBhZ2VzDQpDb2xvY2EgYGluZGV4Lmh0bWxgIGVuIGxhIHJhw616IGRlbCByZXBvc2l0b3Jpby4gRW4gU2V0dGluZ3Mg4oaSIFBhZ2VzIHNlbGVjY2lvbmEgbGEgcHVibGljYWNpw7NuIGRlc2RlIGxhIHJhbWEgcXVlIGNvbnRpZW5lIGVsIGFyY2hpdm8geSBsYSBjYXJwZXRhIHJhw616LiBFbCBIVE1MIGVzIGF1dMOzbm9tbyB5IG5vIHJlcXVpZXJlIGRlcGVuZGVuY2lhcyBuaSBjb21waWxhY2nDs24uDQoNCiMjIENvbXByb2JhY2lvbmVzDQpDb24gTm9kZS5qcyBpbnN0YWxhZG8sIGVqZWN1dGEgYG5vZGUgLS10ZXN0YC4gTGFzIHBydWViYXMgZGUgbGFzIGNvcGlhcyBjb21wcnVlYmFuIHRhbnRvIGBlbmdpbmUuanNgIGNvbW8gZWwgbW90b3IgaW50ZWdyYWRvIGVuIGVsIEhUTUwgcHVibGljYWRvLg0KDQo=" download="Guia_Cabina_A320.md">Guía de uso</a></footer></main>
-<dialog id="modal"><form id="dialogForm" method="dialog"><div class="modalhead"><h2 id="modalTitle"></h2><button class="iconbtn" value="cancel" formnovalidate id="closeDialog" aria-label="Cerrar" type="button"><i data-i="close"></i></button></div><div id="modalBody"></div><div class="modalActions" id="modalActions"></div></form></dialog><div id="toast" role="status" aria-live="polite" hidden></div><input type="file" id="importFile" accept=".cabina320,.json,application/json" hidden>
+<dialog id="modal" aria-labelledby="modalTitle"><form id="dialogForm" method="dialog"><div class="modalhead"><h2 id="modalTitle"></h2><button class="iconbtn" value="cancel" formnovalidate id="closeDialog" aria-label="Cerrar" type="button"><i data-i="close"></i></button></div><div id="modalBody"></div><div class="modalActions" id="modalActions"></div></form></dialog><div id="toast" role="status" aria-live="polite" hidden></div><input type="file" id="importFile" accept=".cabina320,.json,application/json" hidden>
 <script>
 /*! pdf-lib
 MIT License
@@ -150,7 +322,7 @@ if(typeof module!=="undefined")module.exports=CabinaEngine;
 // Geometry shared by the editor, practice and PNG export.
 const CabinaDibujo = (() => {
   const defaultCurve = 0.16;
-  const roleInk = {PF:"#abe876", PM:"#ffd06b"};
+  const roleInk = {PF:"#9fd2ff", PM:"#ffa6b7"};
 
   function bendFor(flow, step, role) {
     if (Number.isFinite(step.bend)) return step.bend;
@@ -196,7 +368,7 @@ const CabinaDibujo = (() => {
     const {start,control,end,left,right}=segment;
     ctx.lineJoin=ctx.lineCap="round";
     const curve=()=>{ctx.beginPath();ctx.moveTo(start.x,start.y);ctx.quadraticCurveTo(control.x,control.y,end.x,end.y);};
-    curve();ctx.strokeStyle="#182423";ctx.lineWidth=7;ctx.stroke();
+    curve();ctx.strokeStyle="#101f35";ctx.lineWidth=7;ctx.stroke();
     ctx.strokeStyle=color;ctx.lineWidth=3.7;ctx.setLineDash(dashed?[10,6]:[]);curve();ctx.stroke();ctx.setLineDash([]);
     ctx.beginPath();ctx.moveTo(left.x,left.y);ctx.lineTo(end.x,end.y);ctx.lineTo(right.x,right.y);ctx.stroke();
   }
@@ -254,15 +426,15 @@ const CabinaDibujo = (() => {
     sheet.width=Math.ceil(width*scale); sheet.height=Math.ceil(height*scale);
     const ctx=sheet.getContext("2d"); ctx.scale(scale,scale); if(diagramOnly)ctx.translate(0,-chartTop);
     const text=(s,x,y,color,font)=>{ctx.fillStyle=color;ctx.font=font;ctx.fillText(s,x,y);};
-    ctx.fillStyle="#142023";ctx.fillRect(0,0,width,height);
-    text("CABINA   /   AIRBUS A320",margin,48,"#bfef81","bold 21px Arial");
-    y=102;for(const t of titleLines){text(t,margin,y,"#f3f7f0","bold 46px Arial");y+=52;}
-    for(const s of sourceLines){text(s,margin,y-12,"#c4d0ca","21px Arial");y+=29;}
+    ctx.fillStyle="#142940";ctx.fillRect(0,0,width,height);
+    text("CABINA   /   AIRBUS A320",margin,48,"#a7cfff","bold 21px Arial");
+    y=102;for(const t of titleLines){text(t,margin,y,"#f4f7fb","bold 46px Arial");y+=52;}
+    for(const s of sourceLines){text(s,margin,y-12,"#d0dce9","21px Arial");y+=29;}
     text("PF   •   Pilot Flying",margin,chartTop-28,roleInk.PF,"bold 23px Arial");
     text("PM   •   Pilot Monitoring",margin+325,chartTop-28,roleInk.PM,"bold 23px Arial");
-    ctx.fillStyle="#10191c";ctx.fillRect(0,chartTop,width,chartEnd-chartTop);
+    ctx.fillStyle="#101f35";ctx.fillRect(0,chartTop,width,chartEnd-chartTop);
     for(const panel of used){
-      const b=boxes[panel];text(panels[panel].label.toUpperCase(),margin,b.y-4,"#baccc8","bold 16px Arial");
+      const b=boxes[panel];text(panels[panel].label.toUpperCase(),margin,b.y-4,"#c3d2e2","bold 16px Arial");
       ctx.drawImage(images[panel],b.x,b.y,b.w,b.h);
     }
     const points=[];
@@ -286,23 +458,23 @@ const CabinaDibujo = (() => {
       }
     }
     for(const p of points){
-      const b=p.label;ctx.fillStyle=roleInk[p.role];ctx.strokeStyle="#13211a";ctx.lineWidth=2.5;
+      const b=p.label;ctx.fillStyle=roleInk[p.role];ctx.strokeStyle="#101f35";ctx.lineWidth=2.5;
       ctx.beginPath();ctx.roundRect(b.x-b.hw,b.y-b.hh,b.hw*2,b.hh*2,12);ctx.fill();ctx.stroke();
-      ctx.textAlign="center";text(p.text,b.x,b.y+7,"#111a15","bold 20px Arial");ctx.textAlign="left";
+      ctx.textAlign="center";text(p.text,b.x,b.y+7,"#101f35","bold 20px Arial");ctx.textAlign="left";
     }
     if(!diagramOnly){
-    text("Indicaciones por rol",margin,chartEnd+43,"#f2f5ef","bold 30px Arial");
+    text("Indicaciones por rol",margin,chartEnd+43,"#f4f7fb","bold 30px Arial");
     roles.forEach((role,i)=>{
       const x=margin+i*(col+gutter);let pos=listTop;
       text(role+"  ·  "+(role==="PF"?"Pilot Flying":"Pilot Monitoring"),x,listTop-14,roleInk[role],"bold 22px Arial");
-      if(!lists[role].length)text("Sin pasos registrados",x,pos+30,"#c3cdc8","20px Arial");
+      if(!lists[role].length)text("Sin pasos registrados",x,pos+30,"#c3d2e2","20px Arial");
       for(const row of lists[role]){
-        ctx.fillStyle="#3f504e";ctx.fillRect(x,pos,col,1);
+        ctx.fillStyle="#435872";ctx.fillRect(x,pos,col,1);
         text(String(row.index).padStart(2,"0"),x,pos+27,roleInk[role],"bold 22px Arial");
         let ty=pos+27;
-        for(const s of row.titles){text(s,x+58,ty,"#f3f7f0","600 22px Arial");ty+=28;}
-        for(const s of row.details){text(s,x+58,ty,"#dce6df","19px Arial");ty+=24;}
-        text(row.panel,x+58,ty,"#adbcba","16px Arial");pos+=row.height;
+        for(const s of row.titles){text(s,x+58,ty,"#f4f7fb","600 22px Arial");ty+=28;}
+        for(const s of row.details){text(s,x+58,ty,"#dce6f0","19px Arial");ty+=24;}
+        text(row.panel,x+58,ty,"#b6c7da","16px Arial");pos+=row.height;
       }
     });
     }
@@ -329,7 +501,7 @@ async function flowPDF(flow, images) {
   const roles = ["PF", "PM"];
   const ink = rgb(.08,.14,.16), secondary = rgb(.27,.33,.35);
   const rule = rgb(.84,.88,.88);
-  const roleInk = {PF:rgb(.16,.39,.20), PM:rgb(.51,.32,.04)};
+  const roleInk = {PF:rgb(.13,.36,.64), PM:rgb(.70,.06,.23)};
   const W=595.28, M=22, G=16, inner=W-2*M, col=(inner-G)/2;
   const toBlob=async()=>new Blob([await pdf.save()],{type:"application/pdf"});
 
@@ -423,7 +595,7 @@ async function flowPDF(flow, images) {
 <script>
 "use strict";
 const {panels,uid,newFlow,demo,clean,assess,maxImportBytes,createBackup,readFlowFile}=CabinaEngine;
-const $=id=>document.getElementById(id), roles=["PF","PM"], colors={PF:"#a9ed72",PM:"#ffcd63"};
+const $=id=>document.getElementById(id), roles=["PF","PM"], colors={PF:"#9fd2ff",PM:"#ffa6b7"};
 const icons={route:'<circle cx="5" cy="18" r="2"/><circle cx="19" cy="6" r="2"/><path d="M7 18h5a4 4 0 0 0 0-8h-1a2 2 0 1 1 0-4h6"/>',play:'<path d="m7 4 13 8-13 8z"/>',layers:'<path d="m12 3 9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5"/>',plane:'<path d="m21 3-6 18-3-8-9-3zM12 13l9-10"/>',scan:'<path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/><circle cx="12" cy="12" r="3"/>',plus:'<path d="M12 5v14M5 12h14"/>',minus:'<path d="M5 12h14"/>',fit:'<path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/>',pointer:'<path d="m5 3 14 10-7 1-3 7z"/>',pencil:'<path d="m4 15 11-11 5 5L9 20l-6 1zM13 6l5 5"/>',drive:'<path d="m5 4-3 11v5h20v-5L19 4zM2 15h20m-5 3h2"/>',download:'<path d="M12 3v12m-5-5 5 5 5-5M3 16v5h18v-5"/>',close:'<path d="m5 5 14 14M19 5 5 19"/>',book:'<path d="M3 5c4-1 6-1 9 1 3-2 5-2 9-1v14c-4-1-6-1-9 1-3-2-5-2-9-1zM12 6v14"/>',chevron:'<path d="m9 5 7 7-7 7"/>',trash:'<path d="M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7m4-7v7"/>',undo:'<path d="M3 10h11a6 6 0 0 1 0 12M3 10l6-6m-6 6 6 6"/>',check:'<path d="m4 12 5 5L20 6"/>',target:'<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/>',list:'<path d="M8 6h13M8 12h13M8 18h13M3 6h1m-1 6h1m-1 6h1"/>',up:'<path d="m6 15 6-6 6 6"/>',down:'<path d="m6 9 6 6 6-6"/>',hint:'<path d="M9 17c0-2-3-3-3-7a6 6 0 1 1 12 0c0 4-3 5-3 7zM9 21h6"/>',edit:'<path d="M4 20h16m-13-5 9-9 3 3-9 9-4 1z"/>'};
 const icon=k=>'<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">'+(icons[k]||"")+'</svg>';
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -470,8 +642,7 @@ async function downloadFlowFile(format,btn){
   btn.disabled=true;btn.textContent="Preparando "+format.toUpperCase()+"…";
   try{
     const snapshot=structuredClone(flow());
-    const images=Object.fromEntries(Object.keys(panels).map(p=>[p,$("panel-"+p)]));
-    const blob=format==="pdf"?await flowPDF(snapshot,images):await CabinaDibujo.poster(snapshot,images);
+    const blob=format==="pdf"?await flowPDF(snapshot,panelImages):await CabinaDibujo.poster(snapshot,panelImages);
     const a=document.createElement("a"),url=URL.createObjectURL(blob);
     a.href=url;a.download=(snapshot.name.replace(/[<>:"/\\|?*]/g,"-").trim()||"Flujo A320")+" - PF y PM."+format;
     document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);
@@ -542,7 +713,11 @@ function bind(id,fn){const e=$(id);if(e)e.onclick=fn;}
 function pickView(v){view=v;zoom=1;aim=null;$("viewport").scrollTo(0,0);draw();}
 function render(){
  const f=flow(),edit=mode==="edit",practice=mode==="practice",result=mode==="result";
- document.querySelectorAll("[data-nav]").forEach(b=>b.classList.toggle("active",b.dataset.nav===(edit?"edit":"practice")));
+ document.querySelectorAll("[data-nav]").forEach(b=>{
+   const active=b.dataset.nav===(edit?"edit":"practice");
+   b.classList.toggle("active",active);
+   b.setAttribute("aria-pressed",String(active));
+ });
  $("headline").textContent=edit?"Flujos de cabina":practice?"Práctica de memoria":"Resultado de la práctica";
  $("intro").textContent=edit?"Marca los mandos en orden y practica la secuencia de cada piloto.":practice?"Selecciona los mandos en la secuencia que recuerdas.":"Compara tus clics con la secuencia de referencia guardada.";
  $("start").innerHTML=icon(edit?"play":practice?"check":"play")+(edit?"Practicar flujo":practice?"Comparar intento":"Repetir práctica");
@@ -578,14 +753,34 @@ function worldLayout(){
  let y=0;const boxes={};for(const p of ["overhead","central","pedestal"]){const w=p==="central"?1000:460,h=w*panels[p].ratio;boxes[p]={x:(1000-w)/2,y,w,h};y+=h+34;}return {w:1000,h:y-34,boxes};
 }
 const mapPoint=p=>{const b=geo[p.panel];return b?{x:b.x+p.x*b.w,y:b.y+p.y*b.h}:null;};
+const panelImages = Object.fromEntries(Object.entries(panels).map(([panel, {label}]) => {
+  const image = new Image();
+  image.id = "panel-" + panel;
+  image.alt = label + " del Airbus A320";
+  image.draggable = false;
+  image.src = cabinaPictures[panel];
+  return [panel, image];
+}));
+let mountedView = null;
 function draw(){
  const vp=$("viewport"),scene=$("scene"),w=vp.clientWidth,h=vp.clientHeight;if(!w||!h)return;
  const world=worldLayout(),padX=w<500?10:22,padY=h<420?50:56,scale=Math.min((w-2*padX)/world.w,(h-2*padY)/world.h)*zoom;
  const sw=Math.max(w,Math.ceil(world.w*scale+padX*2)),sh=Math.max(h,Math.ceil(world.h*scale+padY*2));
  scene.style.width=sw+"px";scene.style.height=sh+"px";geo={};
- for(const p of Object.keys(panels)){let img=$("panel-"+p);if(!img){img=document.createElement("img");img.id="panel-"+p;img.alt=panels[p].label+" del Airbus A320";img.draggable=false;img.src=cabinaPictures[p];scene.insertBefore(img,$("overlay"));}
- const b=world.boxes[p];img.hidden=!b;if(!b)continue;const rect={x:(sw-world.w*scale)/2+b.x*scale,y:(sh-world.h*scale)/2+b.y*scale,w:b.w*scale,h:b.h*scale};geo[p]=rect;
- Object.assign(img.style,{left:rect.x+"px",top:rect.y+"px",width:rect.w+"px",height:rect.h+"px"});}
+ if (mountedView !== view) {
+   const visibleImages = Object.keys(world.boxes).map(panel => panelImages[panel]);
+   scene.replaceChildren(...visibleImages, $("overlay"));
+   mountedView = view;
+ }
+ for (const [panel, box] of Object.entries(world.boxes)) {
+   const x = (sw - world.w * scale) / 2 + box.x * scale;
+   const y = (sh - world.h * scale) / 2 + box.y * scale;
+   const width = box.w * scale, height = box.h * scale;
+   geo[panel] = {x, y, w: width, h: height};
+   Object.assign(panelImages[panel].style, {
+     left: x + "px", top: y + "px", width: width + "px", height: height + "px"
+   });
+ }
  $("viewTitle").textContent=view==="all"?"CABINA COMPLETA":panels[view].label.toUpperCase();$("zoomText").textContent=Math.round(zoom*100)+"%";$("minus").disabled=zoom<=1;$("plus").disabled=zoom>=16;
  document.querySelectorAll("[data-view]").forEach(b=>{b.classList.toggle("on",view===b.dataset.view);b.setAttribute("aria-pressed",String(view===b.dataset.view));});
  const resultColors={ok:"#8deb9b",error:"#ff817b",neutral:"#8edcff"};
@@ -619,7 +814,7 @@ function draw(){
          const xy=q=>q.x+" "+q.y;
          const path="M "+xy(g.start)+" Q "+xy(g.control)+" "+xy(g.end);
          const head="M "+xy(g.left)+" L "+xy(g.end)+" "+xy(g.right);
-         const lineColor=mode==="result"?"#b8c5c4":color;
+         const lineColor=mode==="result"?"#c2cddd":color;
          paths+='<g fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="'+(mode==="practice"?.45:opacity)+'"><path d="'+path+'" stroke="#111b20" stroke-width="4.3"/><path class="route-line" d="'+path+'" stroke="'+lineColor+'" stroke-width="2.2" '+(mark||tag==="PM"?'stroke-dasharray="5 4"':'')+'/>'+'<path d="'+head+'" stroke="'+lineColor+'" stroke-width="2.4"/></g>';
        }
      }
@@ -636,8 +831,8 @@ function draw(){
        return;
      }
      const yMark=mode==="result"?(mark?-10:8):0;
-     const shape=mark?'<path d="M 0 -10 10 0 0 10 -10 0Z" fill="#15252a" stroke="'+ink+'" stroke-width="2"/>':'<circle r="12.5" fill="'+ink+'" stroke="#18231e" stroke-width="2.5"/>';
-     markers+='<g transform="translate('+x+' '+(y+yMark)+')" opacity="'+(mode==="practice"?.64:opacity)+'">'+shape+'<text text-anchor="middle" y="4" font-family="Consolas,monospace" font-size="11.5" font-weight="bold" fill="'+(mark?"#f4fbff":"#142013")+'">'+(i+1)+'</text></g>';
+     const shape=mark?'<path d="M 0 -10 10 0 0 10 -10 0Z" fill="#15252a" stroke="'+ink+'" stroke-width="2"/>':'<circle r="12.5" fill="'+ink+'" stroke="#102039" stroke-width="2.5"/>';
+     markers+='<g transform="translate('+x+' '+(y+yMark)+')" opacity="'+(mode==="practice"?.64:opacity)+'">'+shape+'<text text-anchor="middle" y="4" font-family="Consolas,monospace" font-size="11.5" font-weight="bold" fill="'+(mark?"#f4fbff":"#102039")+'">'+(i+1)+'</text></g>';
    });
  }
  if(mode==="edit"){
