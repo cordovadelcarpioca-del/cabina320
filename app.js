@@ -1,6 +1,6 @@
 "use strict";
 const {panels,uid,newFlow,demo,clean,assess,maxImportBytes,createBackup,readFlowFile}=CabinaEngine;
-const $=id=>document.getElementById(id), roles=["PF","PM"], colors={PF:"#a9ed72",PM:"#ffcd63"};
+const $=id=>document.getElementById(id), roles=["PF","PM"], colors={PF:"#9fd2ff",PM:"#ffa6b7"};
 const icons={route:'<circle cx="5" cy="18" r="2"/><circle cx="19" cy="6" r="2"/><path d="M7 18h5a4 4 0 0 0 0-8h-1a2 2 0 1 1 0-4h6"/>',play:'<path d="m7 4 13 8-13 8z"/>',layers:'<path d="m12 3 9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5"/>',plane:'<path d="m21 3-6 18-3-8-9-3zM12 13l9-10"/>',scan:'<path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/><circle cx="12" cy="12" r="3"/>',plus:'<path d="M12 5v14M5 12h14"/>',minus:'<path d="M5 12h14"/>',fit:'<path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/>',pointer:'<path d="m5 3 14 10-7 1-3 7z"/>',pencil:'<path d="m4 15 11-11 5 5L9 20l-6 1zM13 6l5 5"/>',drive:'<path d="m5 4-3 11v5h20v-5L19 4zM2 15h20m-5 3h2"/>',download:'<path d="M12 3v12m-5-5 5 5 5-5M3 16v5h18v-5"/>',close:'<path d="m5 5 14 14M19 5 5 19"/>',book:'<path d="M3 5c4-1 6-1 9 1 3-2 5-2 9-1v14c-4-1-6-1-9 1-3-2-5-2-9-1zM12 6v14"/>',chevron:'<path d="m9 5 7 7-7 7"/>',trash:'<path d="M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7m4-7v7"/>',undo:'<path d="M3 10h11a6 6 0 0 1 0 12M3 10l6-6m-6 6 6 6"/>',check:'<path d="m4 12 5 5L20 6"/>',target:'<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/>',list:'<path d="M8 6h13M8 12h13M8 18h13M3 6h1m-1 6h1m-1 6h1"/>',up:'<path d="m6 15 6-6 6 6"/>',down:'<path d="m6 9 6 6 6-6"/>',hint:'<path d="M9 17c0-2-3-3-3-7a6 6 0 1 1 12 0c0 4-3 5-3 7zM9 21h6"/>',edit:'<path d="M4 20h16m-13-5 9-9 3 3-9 9-4 1z"/>'};
 const icon=k=>'<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">'+(icons[k]||"")+'</svg>';
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -95,7 +95,11 @@ function bind(id,fn){const e=$(id);if(e)e.onclick=fn;}
 function pickView(v){view=v;zoom=1;aim=null;$("viewport").scrollTo(0,0);draw();}
 function render(){
  const f=flow(),edit=mode==="edit",practice=mode==="practice",result=mode==="result";
- document.querySelectorAll("[data-nav]").forEach(b=>b.classList.toggle("active",b.dataset.nav===(edit?"edit":"practice")));
+ document.querySelectorAll("[data-nav]").forEach(b=>{
+   const active=b.dataset.nav===(edit?"edit":"practice");
+   b.classList.toggle("active",active);
+   b.setAttribute("aria-pressed",String(active));
+ });
  $("headline").textContent=edit?"Flujos de cabina":practice?"Práctica de memoria":"Resultado de la práctica";
  $("intro").textContent=edit?"Marca los mandos en orden y practica la secuencia de cada piloto.":practice?"Selecciona los mandos en la secuencia que recuerdas.":"Compara tus clics con la secuencia de referencia guardada.";
  $("start").innerHTML=icon(edit?"play":practice?"check":"play")+(edit?"Practicar flujo":practice?"Comparar intento":"Repetir práctica");
@@ -148,8 +152,8 @@ function draw(){
  const path='M '+sx+' '+sy+' L '+tx+' '+ty;const arrow='M '+(tx-ux*8-uy*4)+' '+(ty-uy*8+ux*4)+' L '+tx+' '+ty+' '+(tx-ux*8+uy*4)+' '+(ty-uy*8-ux*4);
  paths+='<g fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="'+opacity+'"><path d="'+path+'" stroke="#111b20" stroke-width="4.3"/><path d="'+path+'" stroke="'+color+'" stroke-width="2.2" '+(mark||tag==="PM"?'stroke-dasharray="5 4"':'')+'/>'+'<path d="'+arrow+'" stroke="'+color+'" stroke-width="2.4"/></g>';}}
  prev=cur;
- const shape=mark?'<path d="M 0 -11 11 0 0 11 -11 0Z" fill="#14354b" stroke="'+color+'" stroke-width="2"/>':'<circle r="12.5" fill="'+color+'" stroke="#18231e" stroke-width="2.5"/>';
- markers+='<g transform="translate('+x+' '+y+')" opacity="'+opacity+'">'+shape+'<text text-anchor="middle" y="4" font-family="Consolas,monospace" font-size="11.5" font-weight="bold" fill="'+(mark?"#f4fbff":"#142013")+'">'+(i+1)+'</text></g>';
+ const shape=mark?'<path d="M 0 -11 11 0 0 11 -11 0Z" fill="#14354b" stroke="'+color+'" stroke-width="2"/>':'<circle r="12.5" fill="'+color+'" stroke="#102039" stroke-width="2.5"/>';
+ markers+='<g transform="translate('+x+' '+y+')" opacity="'+opacity+'">'+shape+'<text text-anchor="middle" y="4" font-family="Consolas,monospace" font-size="11.5" font-weight="bold" fill="'+(mark?"#f4fbff":"#102039")+'">'+(i+1)+'</text></g>';
  });}
  if(mode==="edit"){if(both){const other=role==="PF"?"PM":"PF";series(flow().steps[other],colors[other],"ref",other);}series(steps(),colors[role],"ref",role);}
  if(mode==="result"&&showRef)series(steps(),colors[role],"ref",role);
